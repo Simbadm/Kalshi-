@@ -1,0 +1,6 @@
+{
+  "name": "Kalshi Intelligence",
+  "description": "Independent prediction-market research, hybrid quantitative forecasting, cross-venue intelligence, and manual trade-analysis terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
