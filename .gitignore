@@ -10,3 +10,6 @@ data/
 .env*
 !.env.example
 *.zip
+
+# Generated PWA development service worker files
+dev-dist/
